@@ -37,7 +37,7 @@ Posey does not collect any data. All reading activity is stored locally on your 
 ## Support
 
 [markfriedlander.github.io/Posey/support](https://markfriedlander.github.io/Posey/support.html)
-[markfriedlander@yahoo.com](mailto:markfriedlander@yahoo.com)
+[appsbymarkf@gmail.com](mailto:appsbymarkf@gmail.com)
 
 ---
 
